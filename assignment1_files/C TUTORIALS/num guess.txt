@@ -1,0 +1,23 @@
+#include<stdio.h>
+int main(){
+    int num,a;
+    printf("ACTUAL NUMBER:--  \n");
+    scanf("%d",&num);
+    printf("ENTER THE NUMBER   \n");
+    scanf("%d",&a);
+    if(num<a)
+{
+    printf("LOWER NUMBER PLEASE");
+
+}
+ else if(num>a)
+ {
+    printf("HIGHER NUMBER PLEASE");
+
+ }
+else{
+    printf("CONGRATS!!!!!!");
+}
+
+
+}
